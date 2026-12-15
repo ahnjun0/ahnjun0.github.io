@@ -1,13 +1,13 @@
 ---
-title: "3rd Astronomy & Space AI Competition — 72-hour solar wind forecasting"
+title: "KASI–KAIST Astronomy & Space AI Challenge — 72-hour solar wind forecasting"
 summary: "Predict solar wind speed 6–72 hours ahead from five days of solar imagery (193 Å / 211 Å) and past wind speed."
 period: "Aug 2026"
 sortDate: "2026-08-21"
 category: "AI/ML"
 role: "Team 'Aing-Aing' · shared across the stack"
-result: "5th place"
+result: "화성상 (5th place)"
 tags: ["Time series", "Imagery", "PyTorch", "RMSE"]
-link: "https://kaist-kasiai.elice.io/"
+link: "https://spaceai.kasi.re.kr/eng/"
 ---
 
 ## Problem

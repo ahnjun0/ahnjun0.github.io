@@ -5,14 +5,15 @@ period: "Sep 2026"
 sortDate: "2026-09-30"
 category: "AI/ML"
 role: "Team of 3 ('Not a Robot') · all driving software"
-result: "3rd Prize · Dept. of CSE Head's Award"
+result: "3등 (3rd place)"
 tags: ["Webots", "SLAM", "Scan matching", "D*", "DWA", "YOLO"]
 featured: 2
+repo: "https://github.com/ahnjun0/pnu-techweek26-apple-rescue"
 ---
 
 ## Problem
 
-2026 CSE TECH WEEK Search & Rescue hackathon for autonomous mobile robots. In a Webots R2025a apartment world, a TurtleBot3 Burger has to **leave the start point, find and approach two red apples, and come back to where it started**.
+The 2026 CSE TECHWEEK Search & Rescue hackathon for autonomous mobile robots at Pusan National University. In a Webots R2025a apartment world, a TurtleBot3 Burger has to **leave the start point, find and approach two red apples, and come back to where it started**.
 
 The constraints were the point: **no map is given, and GNSS or any absolute position is banned**, with a cap on the robot's default speed. That leaves wheel encoders, a 2D LiDAR, a camera, and a compass and gyro. A pedestrian walks the apartment at 0.2 m/s, contact costs points, and the judging criteria explicitly included keeping "a sufficient safety margin".
 

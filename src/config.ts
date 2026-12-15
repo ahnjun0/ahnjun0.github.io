@@ -24,7 +24,7 @@ export const hero = {
 export const about = {
   paragraphs: [
     "**LLM 파인튜닝**부터 **공공데이터 분석**, **게임 AI**, **브라우저 확장**까지. 모델 한 층에 머무르기보다, 문제를 정의하는 일부터 배포해서 쓰이게 하는 일까지 전부 해보는 쪽을 택해 왔습니다.",
-    "2022년 학부 AI 대회 금상 두 개로 시작했고, 국방통합데이터센터에서 보안관제·체계관제를 맡았습니다. 2026년 복학 후 KAIST 몰입캠프, AID 회장, 카카오테크캠퍼스를 연달아 지나왔고, 제5회 대학 연합 딥러닝 챌린지 2026에서는 개인전 3등상을 받았습니다. 2026년 10월부터는 네이버클라우드에서 HyperCLOVA X 학습 데이터를 설계하고 합성하는 인턴으로 일하고 있습니다.",
+    "2022년 학부 AI 대회 금상 두 개로 시작했고, 국방통합데이터센터에서 보안관제·체계관제를 맡았습니다. 2026년 복학 후 KAIST 몰입캠프, AID 회장, 카카오테크캠퍼스를 연달아 지나왔고, 제5회 대학 연합 아주 소중한 딥러닝 챌린지에서는 개인전 3등(전체 7위)으로 입상했습니다. 2026년 10월부터는 네이버클라우드에서 HyperCLOVA X 학습 데이터를 설계하고 합성하는 인턴으로 일하고 있습니다.",
   ],
   skills: ["Python", "PyTorch", "LoRA / vLLM", "Django", "FastAPI", "TypeScript", "Docker", "LiveKit", "Chrome Extension"],
 };
@@ -67,20 +67,20 @@ export type Award = {
   year: string; name: string; org: string; result: string; soft?: boolean; link?: string;
 };
 export const awards: Award[] = [
-  { year: "2026", name: "2026 CSE TECH WEEK 자율 이동로봇 기반 Search & Rescue 해커톤", org: "부산대학교 정보컴퓨터공학부", result: "3등상 · 정보컴퓨터공학부장상" },
-  { year: "2026", name: "제5회 대학 연합 딥러닝 챌린지 (DLC) 2026", org: "아주대학교 SW중심대학사업단 · AI융합교육원", result: "3등상 · 7위 (개인전)", link: "https://github.com/ahnjun0/dlc2026-submission" },
-  { year: "2026", name: "제3회 천문우주 AI 경진대회", org: "한국천문연구원 · KAIST", result: "5위", link: "https://kaist-kasiai.elice.io/" },
-  { year: "2026", name: "DIVE 2026 부산시설공단×윌체어 트랙", org: "부산광역시 · 부산테크노파크", result: "3등 · 원장상", link: "https://www.dxchallenge.co.kr/dive-2026" },
-  { year: "2026", name: "AI TOP 100 (CAMPUS)", org: "카카오임팩트 · 브라이언임팩트", result: "Finalist", link: "https://www.etnews.com/20260406000039" },
-  { year: "2026", name: "독서토론대회 『AI는 인간을 먹고 자란다』", org: "부산대학교 교양교육원", result: "대상 · 총장상", soft: true },
+  { year: "2026", name: "2026 CSE TECHWEEK 자율 이동 로봇 기반 Search & Rescue 해커톤 대회", org: "부산대학교 정보컴퓨터공학부", result: "3등", link: "https://github.com/ahnjun0/pnu-techweek26-apple-rescue" },
+  { year: "2026", name: "제5회 대학 연합 아주 소중한 딥러닝 챌린지", org: "아주대학교 SW중심대학사업단 · AI융합교육원 · 개인전 7위", result: "3등 (아주대학교 사업단장상)", link: "https://www.ajou.ac.kr/aiedu/swuniv/swimpact-program03.do" },
+  { year: "2026", name: "제3회 천문우주 AI 경진대회", org: "한국천문연구원 · KAIST", result: "화성상 (5위)", link: "https://spaceai.kasi.re.kr/kor/c-track.php" },
+  { year: "2026", name: "제3회 DIVE 2026 부산시설공단 X 윌체어 트랙", org: "부산광역시 · 부산테크노파크", result: "3등 (부산테크노파크원장상)", link: "https://www.dxchallenge.co.kr/dive-2026" },
+  { year: "2026", name: "AI TOP 100 (CAMPUS)", org: "카카오임팩트 · 브라이언임팩트", result: "Finalist (100인)", link: "https://www.kakaocorp.com/page/detail/11978" },
+  { year: "2026", name: "2026학년도 1학기 독서토론대회", org: "부산대학교 교양교육원 · 주제도서 『AI는 인간을 먹고 자란다』", result: "대상 (총장상)", soft: true, link: "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN109&mode=view&board_seq=1509338" },
   { year: "2026", name: "AID AI Challenge — 루미큐브 에이전트 제출", org: "AID", result: "최우수상" },
-  { year: "2024", name: "제23회 병영문학상 시 부문", org: "국방부", result: "입선", soft: true },
-  { year: "2023", name: "제1회 건국대학교 해커톤", org: "건국대 SW중심대학사업단", result: "우수상", link: "https://github.com/Hackaton-Warriors/2023-Konkuk-Univ-HACKATON" },
-  { year: "2023", name: "PNU CodeRace Beginner", org: "부산대 정보컴퓨터공학부", result: "은상" },
-  { year: "2022", name: "PNU AI Landmark Classification Contest", org: "부산대 정보컴퓨터공학부", result: "금상" },
-  { year: "2022", name: "PNU AI Art-Generation Contest", org: "부산대 정보컴퓨터공학부", result: "금상" },
-  { year: "2022", name: "2022 부산 코딩경진대회", org: "동명대 SW중심대학사업단", result: "동상" },
-  { year: "2019", name: "제1회 인공지능기반 청소년캠프", org: "부산광역시교육청", result: "최우수상" },
+  { year: "2024", name: "제23회 병영문학상 시 부문", org: "대한민국 국방부", result: "입선", soft: true, link: "https://www.mndculture.co.kr/" },
+  { year: "2023", name: "제1회 건국대학교 해커톤 경진대회", org: "건국대학교 SW중심대학사업단", result: "우수상", link: "https://github.com/Hackaton-Warriors/2023-Konkuk-Univ-HACKATON" },
+  { year: "2023", name: "2023년 부산대학교 프로그래밍 대회 CodeRace-Beginner", org: "부산대학교 정보컴퓨터공학부", result: "은상" },
+  { year: "2022", name: "PNU Landmark Classification Challenge", org: "부산대학교 정보컴퓨터공학부 · PNU CSE TECH WEEK 2022", result: "금상 (1위)", link: "https://github.com/PNUCSE/2022_DLC_LandmarkClassification" },
+  { year: "2022", name: "PNU AI-based Art Generation Contest", org: "부산대학교 정보컴퓨터공학부 · PNU CSE TECH WEEK 2022", result: "금상 (1위)", link: "https://docs.google.com/document/d/1SozR4Z0wgjDETKGn1pL6tL54vaDsehVZOZ_-pacU_6o/edit" },
+  { year: "2022", name: "2022 부산 코딩경진대회 대학부", org: "동명대학교 SW중심대학사업단", result: "동상", link: "https://sw-contest.goorm.io/assessment/32269/2022-%EB%B6%80%EC%82%B0%EC%BD%94%EB%94%A9%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C" },
+  { year: "2019", name: "제1회 인공지능기반 청소년캠프 [더 나은 부산 만들기]", org: "부산광역시교육청", result: "최우수상" },
 ];
 
 export const certifications = ["PCCE Lv.3", "육상무선통신사", "무인동력비행장치 4종"];
@@ -105,7 +105,7 @@ export const heroEn = {
 export const aboutEn = {
   paragraphs: [
     "From **LLM fine-tuning** to **public-data analysis**, **game AI**, and **browser extensions**. Rather than staying in one layer, I've chosen to do the whole thing — from defining the problem to shipping something people actually use.",
-    "I started with two gold prizes at undergraduate AI contests in 2022, then handled security and systems monitoring at the Defense Integrated Data Center during military service. Since returning in 2026 I've gone through KAIST Madcamp, a term as president of AID, and Kakao Tech Campus, and took 3rd Prize (solo) at the 5th Inter-University Deep Learning Challenge 2026. Since October 2026 I've been an intern at NAVER Cloud, designing and synthesizing training data for HyperCLOVA X.",
+    "I started by winning two undergraduate AI contests in 2022, then handled security and systems monitoring at the Defense Integrated Data Center during military service. Since returning in 2026 I've gone through KAIST Madcamp, a term as president of AID, and Kakao Tech Campus, and placed 7th overall (solo) at 제5회 대학 연합 아주 소중한 딥러닝 챌린지, a deep learning contest across six Korean universities. Since October 2026 I've been an intern at NAVER Cloud, designing and synthesizing training data for HyperCLOVA X.",
   ],
   skills: about.skills,
 };
@@ -142,20 +142,20 @@ export const experienceEn: Experience[] = [
 ];
 
 export const awardsEn: Award[] = [
-  { year: "2026", name: "2026 CSE TECH WEEK Search & Rescue Hackathon (autonomous mobile robots)", org: "Dept. of CSE, Pusan National University", result: "3rd Prize · Dept. Head's Award" },
-  { year: "2026", name: "5th Inter-University Deep Learning Challenge (DLC) 2026", org: "Ajou Univ. SW-centered University Project · AI Convergence Education Institute", result: "3rd Prize · 7th overall (solo)", link: "https://github.com/ahnjun0/dlc2026-submission" },
-  { year: "2026", name: "3rd Astronomy & Space AI Competition", org: "KASI · KAIST", result: "5th place", link: "https://kaist-kasiai.elice.io/" },
-  { year: "2026", name: "DIVE 2026 — Busan Facilities Corp. × Wheelchair track", org: "Busan Metropolitan City · Busan Technopark", result: "3rd · President's Award", link: "https://www.dxchallenge.co.kr/dive-2026" },
-  { year: "2026", name: "AI TOP 100 (Campus)", org: "Kakao Impact · Brian Impact", result: "Finalist (top 100)", link: "https://www.etnews.com/20260406000039" },
-  { year: "2026", name: "Reading Debate Competition — AI Feeds on Humans", org: "Pusan National University", result: "1st · President's Award", soft: true },
-  { year: "2026", name: "AID AI Challenge — Rummikub agent submission", org: "AID", result: "Grand Prize" },
-  { year: "2024", name: "23rd Military Literature Award, poetry", org: "Ministry of National Defense", result: "Honorable Mention", soft: true },
-  { year: "2023", name: "1st Konkuk University Hackathon", org: "Konkuk Univ. SW-centered University Project", result: "Excellence Award", link: "https://github.com/Hackaton-Warriors/2023-Konkuk-Univ-HACKATON" },
-  { year: "2023", name: "PNU CodeRace (Beginner)", org: "Dept. of CSE, PNU", result: "Silver" },
-  { year: "2022", name: "PNU AI Landmark Classification Contest", org: "Dept. of CSE, PNU", result: "Gold Prize" },
-  { year: "2022", name: "PNU AI Art-Generation Contest", org: "Dept. of CSE, PNU", result: "Gold Prize" },
-  { year: "2022", name: "Busan Coding Contest", org: "Tongmyong Univ. SW-centered University Project", result: "Bronze" },
-  { year: "2019", name: "1st AI-based Youth Camp", org: "Busan Office of Education", result: "Grand Prize" },
+  { year: "2026", name: "2026 CSE TECHWEEK 자율 이동 로봇 기반 Search & Rescue 해커톤 대회", org: "Pusan National University · autonomous robot hackathon, team of 3", result: "3등 (3rd place)", link: "https://github.com/ahnjun0/pnu-techweek26-apple-rescue" },
+  { year: "2026", name: "제5회 대학 연합 아주 소중한 딥러닝 챌린지", org: "Ajou University · LLM fine-tuning contest across six universities, solo", result: "3등 (7th overall)", link: "https://www.ajou.ac.kr/aiedu/swuniv/swimpact-program03.do" },
+  { year: "2026", name: "KASI–KAIST Astronomy & Space AI Challenge", org: "KASI · KAIST", result: "화성상 (5th place)", link: "https://spaceai.kasi.re.kr/eng/" },
+  { year: "2026", name: "제3회 DIVE 2026 부산시설공단 X 윌체어 트랙", org: "Busan Metropolitan City · Busan Technopark · data hackathon", result: "3등 (3rd in track)", link: "https://www.dxchallenge.co.kr/dive-2026" },
+  { year: "2026", name: "AI TOP 100 (CAMPUS)", org: "Kakao Impact · Brian Impact", result: "Finalist (top 100)", link: "https://www.kakaocorp.com/page/detail/12001?lang=ENG" },
+  { year: "2026", name: "2026학년도 1학기 독서토론대회", org: "Pusan National University · team debate on the book Feeding the Machine", result: "대상 (1st place)", soft: true, link: "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN109&mode=view&board_seq=1509338" },
+  { year: "2026", name: "AID AI Challenge — Rummikub agent submission", org: "AID", result: "최우수상" },
+  { year: "2024", name: "제23회 병영문학상 시 부문", org: "Ministry of National Defense, Republic of Korea · poetry", result: "입선", soft: true, link: "https://www.mndculture.co.kr/" },
+  { year: "2023", name: "제1회 건국대학교 해커톤 경진대회", org: "Konkuk University · news summarization service, team of 4", result: "우수상", link: "https://github.com/Hackaton-Warriors/2023-Konkuk-Univ-HACKATON" },
+  { year: "2023", name: "2023년 부산대학교 프로그래밍 대회 CodeRace-Beginner", org: "Pusan National University · programming contest", result: "은상" },
+  { year: "2022", name: "PNU Landmark Classification Challenge", org: "Pusan National University · PNU CSE TECH WEEK 2022", result: "금상 (1st place)", link: "https://github.com/PNUCSE/2022_DLC_LandmarkClassification" },
+  { year: "2022", name: "PNU AI-based Art Generation Contest", org: "Pusan National University · PNU CSE TECH WEEK 2022", result: "금상 (1st place)", link: "https://docs.google.com/document/d/1SozR4Z0wgjDETKGn1pL6tL54vaDsehVZOZ_-pacU_6o/edit" },
+  { year: "2022", name: "2022 부산 코딩경진대회 대학부", org: "Tongmyong University · coding contest, university division", result: "동상", link: "https://sw-contest.goorm.io/assessment/32269/2022-%EB%B6%80%EC%82%B0%EC%BD%94%EB%94%A9%EA%B2%BD%EC%A7%84%EB%8C%80%ED%9A%8C" },
+  { year: "2019", name: "제1회 인공지능기반 청소년캠프 [더 나은 부산 만들기]", org: "Busan Metropolitan City Office of Education · high-school AI camp", result: "최우수상" },
 ];
 
 export const certificationsEn = ["PCCE Lv.3", "Land Radio Telecommunication Operator", "UAV Pilot (Class 4)"];

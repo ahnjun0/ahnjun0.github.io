@@ -14,6 +14,8 @@ const t = ui[lang];
 const coll = lang === "en" ? "projectsEn" : "projects";
 const all = await getCollection(coll, ({ data }) => !data.draft);
 const featured = all.filter((p) => p.data.featured).sort((a, b) => a.data.featured! - b.data.featured!);
+// 영어판에 남긴 한국어 고유명은 스크린리더가 한국어로 읽게 표시
+const koLang = (s: string) => (lang === "en" && /[가-힣]/.test(s) ? "ko" : undefined);
 const md = (s: string) => s.replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
 const repoCount = await publicRepoCount("ahnjun0");
 ---
@@ -50,7 +52,7 @@ const repoCount = await publicRepoCount("ahnjun0");
             <li>
               <Tag class:list={["r", { soft: a.soft }]} href={a.link} target={a.link ? "_blank" : undefined} rel={a.link ? "noopener" : undefined}>
                 <span class="y">{a.year}</span>
-                <span>{a.name}<span class="o">{a.org}</span></span>
+                <span><span lang={koLang(a.name)}>{a.name}</span><span class="o">{a.org}</span></span>
                 <span class="res">{a.result}</span>
                 {a.link && <span class="sr-only">({t.newWindow})</span>}
               </Tag>

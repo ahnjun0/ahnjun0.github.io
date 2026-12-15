@@ -5,14 +5,15 @@ period: "2026.09"
 sortDate: "2026-09-30"
 category: "AI/ML"
 role: "팀 '로봇이아닙니다' 3인 · 주행 소프트웨어 전체 구현"
-result: "3등상 · 정보컴퓨터공학부장상"
+result: "3등"
 tags: ["Webots", "SLAM", "스캔 매칭", "D*", "DWA", "YOLO"]
 featured: 2
+repo: "https://github.com/ahnjun0/pnu-techweek26-apple-rescue"
 ---
 
 ## 문제
 
-2026 CSE TECH WEEK 자율 이동로봇 기반 Search & Rescue 해커톤. Webots R2025a의 아파트 월드에서 TurtleBot3 Burger가 **시작점에서 출발해 빨간 사과 2개를 찾아 접근한 뒤 다시 시작점으로 돌아오는** 임무입니다.
+2026 CSE TECHWEEK 자율 이동 로봇 기반 Search & Rescue 해커톤 대회. Webots R2025a의 아파트 월드에서 TurtleBot3 Burger가 **시작점에서 출발해 빨간 사과 2개를 찾아 접근한 뒤 다시 시작점으로 돌아오는** 임무입니다.
 
 제약이 핵심이었습니다. **지도는 주어지지 않고, GNSS·절대 위치는 쓸 수 없고**, 기본 로봇 속도를 넘길 수 없습니다. 쓸 수 있는 건 휠 엔코더, 2D LiDAR, 카메라, 나침반·자이로뿐입니다. 집 안에는 0.2 m/s로 걸어 다니는 보행자가 있어 충돌하면 감점이고, 심사 기준에는 "충분한 안전거리"가 들어 있었습니다.
 

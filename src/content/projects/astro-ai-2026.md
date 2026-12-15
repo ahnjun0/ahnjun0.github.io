@@ -5,9 +5,9 @@ period: "2026.08"
 sortDate: "2026-08-21"
 category: "AI/ML"
 role: "팀 '에잉아잉' · 공동 전반"
-result: "5위"
+result: "화성상 (5위)"
 tags: ["시계열", "영상", "PyTorch", "RMSE"]
-link: "https://kaist-kasiai.elice.io/"
+link: "https://spaceai.kasi.re.kr/kor/c-track.php"
 ---
 
 ## 문제
@@ -20,6 +20,6 @@ Train 9,607 / Val 1,199 / Test 3,868 샘플. 검증 데이터는 모델 선택 �
 
 ## 결과
 
-본선(8.18–21) 진출 30팀 중 **5위**, 총 5팀 수상 안에 들었습니다.
+본선(8.18–21) 진출 30팀 중 **5위**로 화성상을 받았습니다(수상 5팀).
 
 팀 저장소는 [Aing-Aing](https://github.com/Aing-Aing) 조직에 있습니다(비공개).

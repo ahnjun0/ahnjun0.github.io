@@ -5,7 +5,7 @@ period: "Jul – Aug 2026"
 sortDate: "2026-08-29"
 category: "Game AI"
 role: "Team (AID)"
-result: "Grand Prize"
+result: "최우수상"
 tags: ["PyTorch", "Distillation", "RL", "ILP"]
 ---
 
@@ -21,4 +21,4 @@ A club competition task. Beat a greedy ILP baseline in two-player Rummikub witho
 
 ## Result
 
-AID Grand Prize.
+Awarded 최우수상 by AID.

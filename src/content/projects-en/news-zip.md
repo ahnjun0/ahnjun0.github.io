@@ -1,11 +1,11 @@
 ---
 title: "News.zip — News summarization for Gen Z"
-summary: "Paste an article link and AI summarizes it in 3–5 lines. 1st Konkuk University Hackathon, 4-person team 'Hackathon Warriors'."
+summary: "Paste an article link and AI summarizes it in 3–5 lines. Built by a team of 4 at a Konkuk University hackathon."
 period: "Jul – Aug 2023"
 sortDate: "2023-08-17"
 category: "Web/App"
 role: "Team · planning, AI, backend"
-result: "Excellence Award"
+result: "우수상"
 tags: ["Django", "React", "Python", "Summarization"]
 repo: "https://github.com/Hackaton-Warriors/2023-Konkuk-Univ-HACKATON"
 ---
@@ -20,4 +20,4 @@ Planning, the AI summarization pipeline, and the Django backend. The frontend is
 
 ## Result
 
-**Excellence Award**, 1st Konkuk University Hackathon (Konkuk University SW-centered University Project).
+Awarded **우수상** at 제1회 건국대학교 해커톤 경진대회, hosted by Konkuk University.
