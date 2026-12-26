@@ -16,8 +16,9 @@ A club competition task. Beat a greedy ILP baseline in two-player Rummikub witho
 ## Approach
 
 - Used the search agent as a **distillation data generator**, not the submission.
-- Staged: first a hybrid (network for the midgame, DFS allowed for endgames with ≤ 5 tiles) with an ablation proving the network's contribution, then a pure-network agent.
-- RL fine-tuning with sparse reward, critic pre-training, and a rank anchor; a `greedy_hold` baseline and an end-on-stuck option to stabilize the training environment.
+- Distilled a search teacher (determinized rollouts + endgame search) into a pure-network policy with DAgger: 67.8% wins against the greedy baseline over 1,000 mirror-paired games, where the same recipe without DAgger collapsed to 28.7%.
+- With the solver's candidate moves held fixed and only the choice changed, random won 40.6%, greedy 46.2% and the network 70.3%, so the gain comes from the network's choice.
+- A hybrid with endgame search and PPO fine-tuning (sparse reward, critic pre-training, rank anchor) were also tried and gave no further gain.
 
 ## Result
 

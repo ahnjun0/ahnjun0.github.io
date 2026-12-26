@@ -72,8 +72,8 @@ export const awards: Award[] = [
   { year: "2026", name: "제3회 천문우주 AI 경진대회", org: "한국천문연구원 · KAIST", result: "화성상 (5위)", link: "https://spaceai.kasi.re.kr/kor/c-track.php" },
   { year: "2026", name: "제3회 DIVE 2026 부산시설공단 X 윌체어 트랙", org: "부산광역시 · 부산테크노파크", result: "3등 (부산테크노파크원장상)", link: "https://www.dxchallenge.co.kr/dive-2026" },
   { year: "2026", name: "AI TOP 100 (CAMPUS)", org: "카카오임팩트 · 브라이언임팩트", result: "Finalist (100인)", link: "https://www.kakaocorp.com/page/detail/11978" },
-  { year: "2026", name: "2026학년도 1학기 독서토론대회", org: "부산대학교 교양교육원 · 주제도서 『AI는 인간을 먹고 자란다』", result: "대상 (총장상)", soft: true, link: "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN109&mode=view&board_seq=1509338" },
-  { year: "2026", name: "AID AI Challenge — 루미큐브 에이전트 제출", org: "AID", result: "최우수상" },
+  { year: "2026", name: "2026학년도 1학기 독서토론대회", org: "부산대학교 교양교육원 · 주제도서 『AI는 인간을 먹고 자란다』", result: "대상", soft: true, link: "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN109&mode=view&board_seq=1509338" },
+  { year: "2026", name: "AID 프로젝트 트랙 — 루미큐브 에이전트", org: "AID", result: "최우수상" },
   { year: "2024", name: "제23회 병영문학상 시 부문", org: "대한민국 국방부", result: "입선", soft: true, link: "https://www.mndculture.co.kr/" },
   { year: "2023", name: "제1회 건국대학교 해커톤 경진대회", org: "건국대학교 SW중심대학사업단", result: "우수상", link: "https://github.com/Hackaton-Warriors/2023-Konkuk-Univ-HACKATON" },
   { year: "2023", name: "2023년 부산대학교 프로그래밍 대회 CodeRace-Beginner", org: "부산대학교 정보컴퓨터공학부", result: "은상" },
@@ -122,7 +122,7 @@ export const experienceEn: Experience[] = [
   {
     title: "AID — Pusan National University AI Club", org: "President", range: "Mar 2026 – Aug 2026", link: "https://github.com/PNU-AID",
     bullets: [
-      "40+ members. Ran seminars (frequent presenter), a research-lab visit, and the homecoming event.",
+      "About 40 members. Ran seminars (frequent presenter), a research-lab visit, and the homecoming event.",
       "Built the official website with a competition auto-grading and leaderboard system (Django, PostgreSQL, Docker).",
     ],
   },
@@ -143,12 +143,12 @@ export const experienceEn: Experience[] = [
 
 export const awardsEn: Award[] = [
   { year: "2026", name: "2026 CSE TECHWEEK 자율 이동 로봇 기반 Search & Rescue 해커톤 대회", org: "Pusan National University · autonomous robot hackathon, team of 3", result: "3등 (3rd place)", link: "https://github.com/ahnjun0/pnu-techweek26-apple-rescue" },
-  { year: "2026", name: "제5회 대학 연합 아주 소중한 딥러닝 챌린지", org: "Ajou University · LLM fine-tuning contest across six universities, solo", result: "3등 (7th overall)", link: "https://www.ajou.ac.kr/aiedu/swuniv/swimpact-program03.do" },
+  { year: "2026", name: "제5회 대학 연합 아주 소중한 딥러닝 챌린지", org: "Ajou University · LLM fine-tuning contest, solo (123 participants)", result: "3등 (7th overall)", link: "https://www.ajou.ac.kr/aiedu/swuniv/swimpact-program03.do" },
   { year: "2026", name: "KASI–KAIST Astronomy & Space AI Challenge", org: "KASI · KAIST", result: "화성상 (5th place)", link: "https://spaceai.kasi.re.kr/eng/" },
   { year: "2026", name: "제3회 DIVE 2026 부산시설공단 X 윌체어 트랙", org: "Busan Metropolitan City · Busan Technopark · data hackathon", result: "3등 (3rd in track)", link: "https://www.dxchallenge.co.kr/dive-2026" },
   { year: "2026", name: "AI TOP 100 (CAMPUS)", org: "Kakao Impact · Brian Impact", result: "Finalist (top 100)", link: "https://www.kakaocorp.com/page/detail/12001?lang=ENG" },
   { year: "2026", name: "2026학년도 1학기 독서토론대회", org: "Pusan National University · team debate on the book Feeding the Machine", result: "대상 (1st place)", soft: true, link: "https://www.pusan.ac.kr/kor/CMS/Board/Board.do?mCode=MN109&mode=view&board_seq=1509338" },
-  { year: "2026", name: "AID AI Challenge — Rummikub agent submission", org: "AID", result: "최우수상" },
+  { year: "2026", name: "AID 프로젝트 트랙 — Rummikub agent", org: "AID", result: "최우수상" },
   { year: "2024", name: "제23회 병영문학상 시 부문", org: "Ministry of National Defense, Republic of Korea · poetry", result: "입선", soft: true, link: "https://www.mndculture.co.kr/" },
   { year: "2023", name: "제1회 건국대학교 해커톤 경진대회", org: "Konkuk University · news summarization service, team of 4", result: "우수상", link: "https://github.com/Hackaton-Warriors/2023-Konkuk-Univ-HACKATON" },
   { year: "2023", name: "2023년 부산대학교 프로그래밍 대회 CodeRace-Beginner", org: "Pusan National University · programming contest", result: "은상" },
