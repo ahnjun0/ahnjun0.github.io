@@ -1,30 +1,38 @@
 ---
-title: "Zero-Matgo — A Matgo AI that learns from the rules alone"
-summary: "No human strategy, only win/loss. Determinized MCTS for the hidden opponent hand; a hand-built engine for ppeok, jjok, heundeulgi, and chongtong."
-period: "Dec 2025 – Jan 2026"
+title: "Zero-Matgo — Tree search and self-play for a card game with hidden hands"
+summary: "A rules engine, a determinized MCTS and a two-level Transformer for Matgo. The first training runs failed; an audit traced it to a sign error in the search."
+period: "Nov 2025 – Jan 2026"
 sortDate: "2026-01-08"
 category: "Game AI"
 role: "Solo"
-tags: ["PyTorch", "MCTS", "Self-play", "AlphaZero"]
+tags: ["PyTorch", "MCTS", "Self-play", "Imperfect information"]
 featured: 4
+repo: "https://github.com/ahnjun0/zero-matgo"
 ---
 
 ## Problem
 
-Training an AlphaGo Zero–style agent for Matgo, the Korean flower-card game. Two things differ from Go: **you cannot see the opponent's hand** (imperfect information), and the rules are messy — ppeok, jjok, ttadak, heundeulgi, chongtong, gukjin transformation, pi-bak / gwang-bak / meong-bak, go/stop.
+Matgo is the two-player form of the Korean card game Go-Stop. I wanted to apply AlphaZero-style search and self-play to it. Three things differ from Go: **the opponent's hand and the deck order are hidden**, every turn flips an unknown card, and the payout of a win ranges from 7 to several hundred points, so win/loss alone does not describe what go/stop is about.
 
 ## Approach
 
-- **Pure Zero**: no human heuristics like "take the gwang" or "go three times". The agent values positions from win/loss outcomes only.
-- **Determinized MCTS**: each simulation fixes (determinizes) the unseen cards, searches, and the results across determinizations are combined to pick a move.
-- **Own rules engine**: standard 48 cards, go/stop at 7+ points, doubling from the third go, heundeulgi/bomb ×2, chongtong instant 10-point win, all the bak penalties — implemented as house rules and pinned with tests.
-- Core (rules) / Env (training) / Agent (MCTS + network) are separated so I could swap network architectures (MatgoNet, a temporal variant).
+- **Rules engine.** Ppeok, jjok, ttadak, bombs, gukjin conversion, go/stop and the bak multipliers, as one implementation shared by the environment, the search and the tests.
+- **Determinized MCTS.** Each simulation shuffles the cards the player has not seen, deals them to the opponent and the deck, and searches that world. One tree is shared across worlds, so the visit counts average over what the player does not know.
+- **Two-level Transformer.** The first level treats the 48 cards of one observation as tokens. The second runs over the player's past observations. Playing a card, choosing a floor card and go/stop each have their own policy head.
+- **Self-play.** Games are searched in batches; the value target is the payout squashed with tanh.
 
-## Result
+## What happened
 
-Self-play training runs, with diagnostic scripts for hand-size vs. win-rate correlation and bias. Quantitative metrics are still being organized, so I'm not listing them here.
+The training runs of December 2025 and January 2026 did not produce a working agent. I noticed the symptom then (the model would not play cards that matched the floor) and changed features, heads and loss weights without fixing it.
+
+Before publishing the code in December 2026 it was audited end to end. The cause was a sign error in the selection step of the search: values were stored from the point of view of the player to move in each node, and selection read them without converting to the player who was choosing, so the search preferred moves that were good for the opponent. Two old checkpoints play a capturing card in 5–6% of the positions where they have the choice; uniform random play does so in 57–59%.
+
+With the corrected search and a hand-written evaluator (no learning), the agent wins 328 of 400 games (82.0%) against random play and 251 of 400 (62.7%) against a rule-based player at 400 simulations per move. With the original selection rule the same agent wins 34.0% against random play. After the fix, a 36-minute CPU training run produced a policy that plays the capturing card in 92% of those positions and, guiding the search, wins 257 of 400 games (64.2%) against the rule-based player. That run is a check of the pipeline; I have not trained a large model.
+
+The audit also found that the temporal input had contained the opponent's observations, and two wrong capture rules in the engine. All fixes have regression tests.
 
 ## What I learned
 
-- One bug in the rules engine poisons the whole training run. I spent longer testing the engine than training, and that was the right call.
-- In imperfect-information games, modeling *what you don't know* is harder than modeling what you do.
+- A falling loss says nothing about whether the targets are right. The policy loss went down while the agent learned to lose.
+- Test the search without the network. A hand-written evaluator against a random player would have exposed the sign error on the first day.
+- In a game of imperfect information, each observation has to be checked for what it reveals. Stacking both players' frames into one sequence leaked the opponent's hand.
